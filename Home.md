@@ -23,7 +23,12 @@ Now establish the location to the jars
 
 (If you're only interested in the Scala API, you can skip this one)
 
-The python sparktk library is `spark-tk/python/sparktk`  It has a few dependencies that you may not have:
+The python sparktk library is `spark-tk/python/sparktk`  It has a few dependencies that you may not have.  Look in the `spark-tk/python/requirements.txt` to see what it needs.
+
+Use pip2.7 to install the ones you don't have --except pyspark.  
+
+(And ideally you should use the same py4j that pyspark is using)
+
 
 
 
